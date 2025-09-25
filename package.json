@@ -1,0 +1,28 @@
+{
+  "name": "playwrightcucumber",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js|| true",
+    "posttest": "npx ts-node src/helper/report.ts",
+    "allure:serve": "npx allure serve allure-results",
+    "test:failed": "cucumber-js -p rerun @rerun.txt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2",
+    "@types/winston": "^2.4.4",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^3.4.1",
+    "allure-js-commons": "^3.4.1",
+    "allure-playwright": "^3.4.1",
+    "dotenv": "^17.2.2",
+    "multiple-cucumber-html-reporter": "3.9.3",
+    "ts-node": "^10.9.2"
+  }
+}
